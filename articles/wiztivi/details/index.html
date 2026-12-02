@@ -29,9 +29,24 @@
       "@id": "https://maeljallais.com/#person",
       "name": "Maël Jallais",
       "url": "https://maeljallais.com",
-      "jobTitle": "Product Designer",
+      "jobTitle": "Product designer UX/UI",
+      "email": "mailto:hello@maeljallais.com",
+      "description": "Product designer UX/UI : design system, intranets, services publics (DSFR) et produits d’IA générative.",
+      "knowsAbout": [
+        "Product design",
+        "UX design",
+        "UI design",
+        "Design system",
+        "DSFR",
+        "Intranet",
+        "Digital workplace",
+        "IA générative",
+        "LLM",
+        "Prototypage"
+      ],
       "sameAs": [
-        "https://www.linkedin.com/in/maeljallais/"
+        "https://www.linkedin.com/in/ma%C3%ABljallais/",
+        "https://www.behance.net/MaelJallais"
       ]
     },
     {
@@ -46,6 +61,15 @@
       },
       "mainEntity": {
         "@id": "https://projets.maeljallais.com/articles/wiztivi/details/#work"
+      },
+      "isPartOf": {
+        "@id": "https://maeljallais.com/#website",
+        "@type": "WebSite",
+        "name": "Portfolio de Maël Jallais",
+        "url": "https://maeljallais.com/"
+      },
+      "breadcrumb": {
+        "@id": "https://projets.maeljallais.com/articles/wiztivi/details/#breadcrumb"
       }
     },
     {
@@ -64,7 +88,32 @@
       },
       "mainEntityOfPage": {
         "@id": "https://projets.maeljallais.com/articles/wiztivi/details/#webpage"
-      }
+      },
+      "dateModified": "2026-12-02"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://projets.maeljallais.com/articles/wiztivi/details/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Portfolio",
+          "item": "https://maeljallais.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Wiztivi",
+          "item": "https://projets.maeljallais.com/articles/wiztivi/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Les détails font l’expérience",
+          "item": "https://projets.maeljallais.com/articles/wiztivi/details/"
+        }
+      ]
     }
   ]
 }</script>
@@ -109,17 +158,27 @@
       <figure class="reader-cover details-art" id="reader-cover" aria-hidden="true"><span class="cover-kicker" id="cover-kicker">Explorations · UI design</span><span class="cover-word" id="cover-word">Le sens
 du détail.</span><span class="cover-shape" id="cover-shape">◯</span></figure>
       
-      <div class="article-body" id="article-body"><div class="article-introduction"><p class="article-lead">Un état de sélection, une commande ou une indication peuvent aider à comprendre où l’on se trouve et ce qui va se passer. Je porte attention à ces détails dans la conception des parcours.</p></div>
-<section class="article-section" aria-labelledby="details-section-1"><div class="article-section-heading"><h2 id="details-section-1">Rendre les interactions lisibles</h2></div><div class="article-section-content"><p>Chez Wiztivi, j’ai travaillé sur des menus, boutons, claviers et états de sélection pour la télévision. La navigation à la télécommande rend ces repères particulièrement importants.</p></div></section>
-<section class="article-section" aria-labelledby="details-section-2"><div class="article-section-heading"><h2 id="details-section-2">Bilan de l’expérience</h2></div><div class="article-section-content"><p>Pour les interfaces TV de Wiztivi, j’ai travaillé sur les repères de navigation jusque dans les états des menus, des boutons et des claviers. Les prototypes complètent les maquettes pour montrer comment l’interface réagit aux actions et discuter des choix avec l’équipe. Mon <a href="../index.html">projet Wiztivi</a> présente plusieurs exemples de ce travail.</p></div></section></div>
+      <div class="article-body" id="article-body"><div class="article-introduction"><p class="article-lead">Un état de sélection, un libellé ou une indication discrète suffisent souvent à faire comprendre où l’on se trouve et ce qui va se passer. Ce sont de petites décisions, mais c’est là que l’expérience se joue.</p></div>
+<section class="article-section" aria-labelledby="details-section-1"><div class="article-section-heading"><h2 id="details-section-1">Rendre les interactions lisibles</h2></div><div class="article-section-content"><p>Chez Wiztivi, j’ai travaillé sur les menus, les boutons, les claviers et les états de sélection d’interfaces TV. Avec une télécommande, on ne pointe rien : on se déplace d’élément en élément. Si l’utilisateur perd de vue l’élément sélectionné, il est perdu.</p><p>L’état de sélection devient donc l’élément le plus important de l’écran. Il doit se voir de loin, se distinguer d’un état désactivé et rester cohérent d’un écran à l’autre.</p></div></section>
+<section class="article-section" aria-labelledby="details-section-2"><div class="article-section-heading"><h2 id="details-section-2">Penser en états, pas en écrans</h2></div><div class="article-section-content"><p>Une maquette montre un instant. Une interface, elle, passe par une série d’états : au repos, sélectionnée, en cours de saisie, validée, en erreur. Pour la télécommande virtuelle, j’ai par exemple décliné trois états du pavé numérique, de la saisie à la sélection d’une chaîne. Même logique pour la définition d’un code personnel ou le réglage de la mise en veille.</p><p>Décliner chaque état oblige à se poser les bonnes questions. Que voit l’utilisateur après avoir appuyé ? Comment sait-il que son action a été prise en compte ? Comment revient-il en arrière ?</p></div></section>
+<section class="article-section" aria-labelledby="details-section-3"><div class="article-section-heading"><h2 id="details-section-3">Prototyper pour discuter</h2></div><div class="article-section-content"><p>Les prototypes complètent les maquettes : ils montrent comment l’interface réagit aux actions, ce qu’un écran statique ne sait pas faire. Chez Wiztivi, j’utilisais Principle pour présenter les interactions à l’équipe.</p><p>Un prototype, même simple, change la discussion. On ne débat plus d’une image, on juge un comportement. C’est souvent là que les détails mal réglés apparaissent, avant le développement plutôt qu’après.</p></div></section>
+<section class="article-section" aria-labelledby="details-section-4"><div class="article-section-heading"><h2 id="details-section-4">Ce que j’en retiens</h2></div><div class="article-section-content"><p>Sur les interfaces TV de Wiztivi, j’ai soigné les repères de navigation jusque dans les états des menus, des boutons et des claviers. Ces détails passent inaperçus quand ils sont bien faits, et se remarquent tout de suite quand ils manquent.</p><p>Mon <a href="../">étude de cas Wiztivi</a> présente plusieurs exemples de ce travail. Sur le même sujet : <a href="../design-systems/">Un système, pas une collection</a>.</p></div></section></div>
 
       
       
     </article>
+    <nav class="related-stories" aria-labelledby="related-title">
+      <h2 id="related-title">À lire aussi</h2>
+      <ul>
+        <li><a class="related-story" href="../../wiztivi/design-systems/"><span class="related-story-meta">Article · Design system</span><h3>Un système, pas une collection.</h3></a></li>
+        <li><a class="related-story" href="../../wiztivi/simplicite/"><span class="related-story-meta">Article · UX design</span><h3>La simplicité se conçoit.</h3></a></li>
+        <li><a class="related-story" href="../../wiztivi/"><span class="related-story-meta">Wiztivi · 2021 à 2023</span><h3>Concevoir des interfaces TV chez Wiztivi.</h3></a></li>
+      </ul>
+    </nav>
   </main>
   <footer class="portfolio-footer" aria-labelledby="contact-title">
-    <h2 id="contact-title">On se recontacte ?</h2>
-    <p>Je suis disponible pour de nouvelles aventures. N'hésitez pas à me contacter par mail ou alors sur les réseaux.</p>
+    <h2 id="contact-title">On travaille ensemble&nbsp;?</h2>
+    <p>Product designer UX/UI, je suis ouvert à un CDI comme à des missions freelance : startups, services publics, intranets et grands comptes, y compris sur des produits d’IA générative et de LLM. Écrivez-moi par mail ou sur LinkedIn.</p>
     <a class="portfolio-contact" href="mailto:hello@maeljallais.com">hello@maeljallais.com</a>
     <img src="../../assets/images/contact-illustration.avif" alt="" width="145" height="145" loading="lazy" decoding="async">
   </footer>

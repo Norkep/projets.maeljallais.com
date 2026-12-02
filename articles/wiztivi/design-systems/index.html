@@ -29,9 +29,24 @@
       "@id": "https://maeljallais.com/#person",
       "name": "Maël Jallais",
       "url": "https://maeljallais.com",
-      "jobTitle": "Product Designer",
+      "jobTitle": "Product designer UX/UI",
+      "email": "mailto:hello@maeljallais.com",
+      "description": "Product designer UX/UI : design system, intranets, services publics (DSFR) et produits d’IA générative.",
+      "knowsAbout": [
+        "Product design",
+        "UX design",
+        "UI design",
+        "Design system",
+        "DSFR",
+        "Intranet",
+        "Digital workplace",
+        "IA générative",
+        "LLM",
+        "Prototypage"
+      ],
       "sameAs": [
-        "https://www.linkedin.com/in/maeljallais/"
+        "https://www.linkedin.com/in/ma%C3%ABljallais/",
+        "https://www.behance.net/MaelJallais"
       ]
     },
     {
@@ -46,6 +61,15 @@
       },
       "mainEntity": {
         "@id": "https://projets.maeljallais.com/articles/wiztivi/design-systems/#work"
+      },
+      "isPartOf": {
+        "@id": "https://maeljallais.com/#website",
+        "@type": "WebSite",
+        "name": "Portfolio de Maël Jallais",
+        "url": "https://maeljallais.com/"
+      },
+      "breadcrumb": {
+        "@id": "https://projets.maeljallais.com/articles/wiztivi/design-systems/#breadcrumb"
       }
     },
     {
@@ -64,7 +88,32 @@
       },
       "mainEntityOfPage": {
         "@id": "https://projets.maeljallais.com/articles/wiztivi/design-systems/#webpage"
-      }
+      },
+      "dateModified": "2026-12-02"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://projets.maeljallais.com/articles/wiztivi/design-systems/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Portfolio",
+          "item": "https://maeljallais.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Wiztivi",
+          "item": "https://projets.maeljallais.com/articles/wiztivi/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Un système, pas une collection",
+          "item": "https://projets.maeljallais.com/articles/wiztivi/design-systems/"
+        }
+      ]
     }
   ]
 }</script>
@@ -109,17 +158,28 @@
       <figure class="reader-cover systems-art" id="reader-cover" aria-hidden="true"><span class="cover-kicker" id="cover-kicker">Explorations · Product design</span><span class="cover-word" id="cover-word">Penser
 ensemble.</span><span class="cover-shape" id="cover-shape">▦</span></figure>
       
-      <div class="article-body" id="article-body"><div class="article-introduction"><p class="article-lead">Un design system rassemble des composants et des règles pour construire des interfaces cohérentes. Il doit aussi aider l’équipe à comprendre quand et comment les utiliser.</p></div>
-<section class="article-section" aria-labelledby="systemes-section-1"><div class="article-section-heading"><h2 id="systemes-section-1">Des composants aux parcours</h2></div><div class="article-section-content"><p>Chez Wiztivi, j’ai contribué au design system Timeless pour la télévision et le mobile. Chez Jalios, j’ai conçu des composants avec leurs variantes et leurs états, en lien avec les parcours produit, et adapté les interfaces aux principes du DSFR.</p></div></section>
-<section class="article-section" aria-labelledby="systemes-section-2"><div class="article-section-heading"><h2 id="systemes-section-2">Bilan de l’expérience</h2></div><div class="article-section-content"><p>Mes contributions à Timeless et au design system Jalios relient les composants aux parcours dans lesquels ils sont utilisés. La documentation des variantes, des états et des comportements sert de base aux échanges avec les développeurs pendant l’intégration. Retrouvez ces contributions dans mes projets <a href="../index.html">Wiztivi</a> et Jalios.</p></div></section></div>
+      <div class="article-body" id="article-body"><div class="article-introduction"><p class="article-lead">Un design system rassemble des composants et des règles pour construire des interfaces cohérentes. Mais une bibliothèque bien rangée ne suffit pas : l’équipe doit savoir quand utiliser un composant, pourquoi, et ce qu’il devient dans un vrai parcours.</p></div>
+<section class="article-section" aria-labelledby="systemes-section-1"><div class="article-section-heading"><h2 id="systemes-section-1">Des composants aux parcours</h2></div><div class="article-section-content"><p>Chez Wiztivi, j’ai contribué à Timeless, le design system utilisé pour la télévision et le mobile. Chez Jalios, j’ai conçu des composants avec leurs variantes et leurs états, en lien avec les parcours produit, et adapté les interfaces aux principes du DSFR, le système de design de l’État.</p><p>Dans les deux cas, le point de départ est le même : un composant n’existe pas pour lui-même. Un bouton, une carte ou un champ de formulaire ne se conçoit pas seul dans un fichier Figma. Il se conçoit dans le parcours où il sera utilisé, avec les contraintes de ce parcours.</p></div></section>
+<section class="article-section" aria-labelledby="systemes-section-2"><div class="article-section-heading"><h2 id="systemes-section-2">Concevoir le composant dans son contexte</h2></div><div class="article-section-content"><p>Avant de figer un composant, je le confronte à des écrans réels. Quelles actions doit-il permettre ? Que se passe-t-il quand le contenu est long, absent ou en erreur ? Comment se comporte-t-il au clavier, ou à la télécommande sur une TV ?</p><p>Ces questions font apparaître les variantes et les états vraiment utiles, et évitent d’en créer qui ne serviront jamais. Une variante doit répondre à un besoin identifié dans un parcours, pas à une envie d’exhaustivité.</p></div></section>
+<section class="article-section" aria-labelledby="systemes-section-3"><div class="article-section-heading"><h2 id="systemes-section-3">Documenter pour l’intégration</h2></div><div class="article-section-content"><p>La documentation, c’est l’endroit où le design system devient un outil d’équipe. J’y décris les variantes, les états et les comportements : ce qui change au survol, à la sélection, en erreur ou pendant un chargement. Cette base sert ensuite aux échanges avec les développeurs pendant l’intégration.</p><p>Une bonne documentation répond aux questions avant qu’on les pose. Elle rend aussi les écarts visibles : quand un écran a besoin d’un comportement qui n’existe pas encore, on en discute, plutôt que de bricoler une exception dans un coin.</p></div></section>
+<section class="article-section" aria-labelledby="systemes-section-4"><div class="article-section-heading"><h2 id="systemes-section-4">Un cadre commun, des produits différents</h2></div><div class="article-section-content"><p>Chez Wiztivi, chaque client avait sa propre identité. Timeless donnait une base commune, tout en laissant chaque interface respecter la marque du client, sur TV comme sur mobile.</p><p>Avec le DSFR, la logique s’inverse : le cadre est imposé, et le travail consiste à y faire entrer des usages métier sans casser la cohérence ni l’accessibilité. Les deux situations demandent la même discipline : savoir ce qui relève du système et ce qui relève du produit.</p></div></section>
+<section class="article-section" aria-labelledby="systemes-section-5"><div class="article-section-heading"><h2 id="systemes-section-5">Ce que j’en retiens</h2></div><div class="article-section-content"><p>Mes contributions à Timeless et au design system Jalios relient toujours les composants aux parcours dans lesquels ils sont utilisés. Un design system utile, c’est moins une collection de composants qu’un langage partagé entre design, produit et développement.</p><p>Ce travail est illustré dans mon <a href="../">étude de cas Wiztivi</a>. Pour aller plus loin, lisez aussi <a href="../simplicite/">La simplicité se conçoit</a>.</p></div></section></div>
 
       
       
     </article>
+    <nav class="related-stories" aria-labelledby="related-title">
+      <h2 id="related-title">À lire aussi</h2>
+      <ul>
+        <li><a class="related-story" href="../../wiztivi/details/"><span class="related-story-meta">Article · UI design</span><h3>Les détails font l’expérience.</h3></a></li>
+        <li><a class="related-story" href="../../wiztivi/simplicite/"><span class="related-story-meta">Article · UX design</span><h3>La simplicité se conçoit.</h3></a></li>
+        <li><a class="related-story" href="../../wiztivi/"><span class="related-story-meta">Wiztivi · 2021 à 2023</span><h3>Concevoir des interfaces TV chez Wiztivi.</h3></a></li>
+      </ul>
+    </nav>
   </main>
   <footer class="portfolio-footer" aria-labelledby="contact-title">
-    <h2 id="contact-title">On se recontacte ?</h2>
-    <p>Je suis disponible pour de nouvelles aventures. N'hésitez pas à me contacter par mail ou alors sur les réseaux.</p>
+    <h2 id="contact-title">On travaille ensemble&nbsp;?</h2>
+    <p>Product designer UX/UI, je suis ouvert à un CDI comme à des missions freelance : startups, services publics, intranets et grands comptes, y compris sur des produits d’IA générative et de LLM. Écrivez-moi par mail ou sur LinkedIn.</p>
     <a class="portfolio-contact" href="mailto:hello@maeljallais.com">hello@maeljallais.com</a>
     <img src="../../assets/images/contact-illustration.avif" alt="" width="145" height="145" loading="lazy" decoding="async">
   </footer>
