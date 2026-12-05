@@ -1,6 +1,6 @@
 # Articles du portfolio
 
-Huit études de projets et trois articles complémentaires regroupés sous Wiztivi, au format statique. Chaque article possède son fichier `index.html` et, s’il en utilise, un dossier `images/`. Un seul CSS et un seul script sont partagés entre les articles.
+Huit études de projets, au format statique. Chaque article possède son fichier `index.html` et, s’il en utilise, un dossier `images/`. Un seul CSS et un seul script sont partagés entre les articles.
 
 ```text
 articles/
@@ -10,9 +10,6 @@ articles/
   wiztivi/
     index.html
     images/
-    design-systems/index.html
-    details/index.html
-    simplicite/index.html
   toms/
     index.html
     images/
