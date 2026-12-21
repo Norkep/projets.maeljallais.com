@@ -101,7 +101,7 @@ section{margin-bottom:34px;scroll-margin-top:28px}
 .project-retry{font-size:14px;min-height:44px}
 
 .project-static-figure{margin:0 0 32px}
-.project-static-figure h2{font-size:18px;margin:16px 0 0}
+.project-static-figure .project-static-title{font-size:18px;margin:16px 0 0;color:var(--text);letter-spacing:-.35px}
 .project-static-figure figcaption{margin:16px 0;color:var(--muted);line-height:1.7}
 .project-static-showcase{margin-bottom:48px}
 
@@ -188,7 +188,7 @@ summary:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--focus);ou
 .reading-page .project-showcase-description{max-width:68ch;font-size:15px}
 .reading-page .project-static-showcase{--cover-extra-height:20px;width:var(--reading-media-width);margin:0 calc((100% - var(--reading-media-width))/2) 88px}
 .reading-page[data-page-id="toyota"] .project-static-showcase{--reading-media-width:min(1200px,calc(100cqw - 2*var(--article-gutter)))}
-.reading-page .project-static-figure h2{max-width:var(--reading-text-width);margin:var(--media-caption-gap) auto 0;font-size:1.125rem;line-height:1.5;font-weight:600;overflow-wrap:anywhere}
+.reading-page .project-static-figure .project-static-title{max-width:var(--reading-text-width);margin:var(--media-caption-gap) auto 0;font-size:1.125rem;line-height:1.5;font-weight:600;overflow-wrap:anywhere}
 .reading-page .project-static-figure figcaption{max-width:var(--reading-text-width);margin:8px auto 0;font-size:1.125rem;line-height:1.5;overflow-wrap:anywhere}
 .reading-page .case-study-figure figcaption{margin:var(--media-caption-gap) 15px 0;font-size:1.125rem;line-height:1.5}
 .reading-page .project-static-more summary{width:fit-content;min-height:44px;margin:24px auto;padding:10px 16px;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
@@ -294,7 +294,7 @@ summary:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--focus);ou
   .reading-page .article-carousel-media>img{width:100%}
   .reading-page .article-carousel-media:not(.article-carousel-media--crop-top)>img{object-fit:contain}
   .reading-page .article-carousel-media.article-carousel-media--mobile-fill>img{object-fit:cover}
-  .reading-page :is(.article-carousel-slide figcaption,.project-static-figure h2,.project-static-figure figcaption,.case-study-figure figcaption){font-size:1.0625rem}
+  .reading-page :is(.article-carousel-slide figcaption,.project-static-figure .project-static-title,.project-static-figure figcaption,.case-study-figure figcaption){font-size:1.0625rem}
   .reading-page .article-section--wide .article-cards{gap:20px}
 }
 
