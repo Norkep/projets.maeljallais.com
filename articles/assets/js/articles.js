@@ -152,7 +152,7 @@ document.querySelectorAll('.project-static-showcase').forEach(showcase => {
     const tab = document.createElement('button');
     tab.type = 'button';
     tab.id = `project-tab-${index}`;
-    tab.textContent = figure.querySelector('h2').textContent;
+    tab.textContent = figure.querySelector('.project-static-title').textContent;
     tab.setAttribute('role', 'tab');
     tab.setAttribute('aria-controls', `project-panel-${index}`);
     const panel = panels[index];
