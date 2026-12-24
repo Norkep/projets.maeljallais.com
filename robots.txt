@@ -1,11 +1,14 @@
 # projets.maeljallais.com
 # Les pages HTML sont indexables. Les images des projets ne doivent pas l'être.
+# Le favicon reste accessible pour s'afficher dans les résultats de recherche.
 
 User-agent: Googlebot-Image
+Allow: /favicon.svg$
 Disallow: /
 
 User-agent: *
 Allow: /
+Allow: /favicon.svg$
 Allow: /articles/assets/css/
 Allow: /articles/assets/js/
 Disallow: /articles/*/images/
