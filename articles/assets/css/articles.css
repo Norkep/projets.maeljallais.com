@@ -44,12 +44,17 @@ section{margin-bottom:34px;scroll-margin-top:28px}
 .related-stories>h2{font-family:var(--display-font);font-weight:var(--display-weight);font-size:28px;line-height:1.3;letter-spacing:var(--display-tracking);margin-bottom:64px}
 .related-stories>ul{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--border)}
 .related-stories li{border-top:1px solid var(--border)}
-.related-story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);align-items:center;gap:24px;padding:24px 16px 24px 0;min-height:96px;transition:background-color .16s ease-out,color .16s ease-out,padding .16s ease-out}
+.related-story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);align-items:center;gap:24px;padding:24px 16px 24px 0;min-height:96px}
 .related-story-meta{font-size:16px;line-height:1.5;color:var(--muted);overflow-wrap:anywhere}
-.related-story h3{font-family:var(--display-font);font-weight:var(--display-weight);font-size:28px;line-height:1.35;letter-spacing:var(--display-tracking);overflow-wrap:anywhere}
-.related-story:is(:hover,:focus-visible){background:var(--soft);padding-inline:16px 0}
-.related-story:is(:hover,:focus-visible) h3{color:var(--accent-ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
-.related-story:focus-visible{outline-offset:4px}
+.related-story h3{font-family:var(--display-font);font-weight:var(--display-weight);font-size:28px;line-height:1.35;letter-spacing:var(--display-tracking);overflow-wrap:anywhere;text-underline-offset:.18em;text-decoration-thickness:1px}
+@media(hover:hover) and (pointer:fine){
+  .related-story:hover h3{color:var(--brand-blue);text-decoration-line:underline}
+}
+.related-story:focus-visible{outline:2px solid var(--focus);outline-offset:4px}
+.related-story:focus-visible h3{color:var(--accent-ink);text-decoration-line:underline}
+@media(prefers-reduced-motion:no-preference){
+  .related-story h3{transition:color .16s ease-out}
+}
 @media(max-width:600px){
   .related-stories{margin-top:64px}
   .related-stories>h2{font-size:24px;margin-bottom:32px}
