@@ -14,7 +14,11 @@
     a:focus-visible{outline:2px solid #376cff;outline-offset:4px}
     h1{font-size:clamp(2rem,6vw,4rem);line-height:1.1;letter-spacing:-.04em;margin:40px 0 12px}
     .projects{list-style:none;padding:0;margin:32px 0}.projects li{border-top:1px solid #d5d5d2}
-    .projects a{display:block;padding:18px 0;text-decoration:none}.projects a:hover strong{text-decoration:underline}
+    .projects a{display:block;padding:18px 0;text-decoration:none}
+    .projects strong{text-underline-offset:.18em;text-decoration-thickness:1px}
+    @media(hover:hover) and (pointer:fine){.projects a:hover strong{color:#2e99e0;text-decoration:underline}}
+    .projects a:focus-visible strong{color:#2e99e0;text-decoration:underline}
+    @media(prefers-reduced-motion:no-preference){.projects strong{transition:color .16s ease-out}}
     strong,span{display:block}strong{font-size:1.25rem}span{opacity:.75}
     footer{border-top:1px solid #d5d5d2}
     @media(prefers-color-scheme:dark){body{background:#171719;color:#f5f5f4}header,footer,.projects li{border-color:#404044}}
