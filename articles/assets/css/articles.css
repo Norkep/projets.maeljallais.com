@@ -62,6 +62,8 @@ section{margin-bottom:34px;scroll-margin-top:28px}
   .related-story-meta{font-size:14px}
   .related-story h3{font-size:24px}
 }
+.related-all{margin-top:32px}
+.related-all a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:.18em}
 /* Project previews: one sliding pill follows the selected tab. */
 .project-showcase{margin:0 auto 64px;max-width:100%;min-width:0}
 .project-showcase-tabs{position:relative;display:flex;align-items:center;gap:4px;width:max-content;max-width:100%;margin:0 auto;padding:4px;border:1px solid var(--border);border-radius:999px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin}
