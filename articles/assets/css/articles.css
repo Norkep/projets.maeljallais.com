@@ -51,6 +51,9 @@ section{margin-bottom:34px;scroll-margin-top:28px}
   .related-story:hover h3{color:var(--brand-blue);text-decoration-line:underline}
 }
 .related-story:focus-visible{outline:2px solid var(--focus);outline-offset:4px}
+.related-all{margin:24px 0 0;font-size:16px;line-height:1.5}
+.related-all a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
+.related-all a:focus-visible{outline:2px solid var(--focus);outline-offset:4px}
 .related-story:focus-visible h3{color:var(--accent-ink);text-decoration-line:underline}
 @media(prefers-reduced-motion:no-preference){
   .related-story h3{transition:color .16s ease-out}
